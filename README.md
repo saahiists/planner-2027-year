@@ -384,5 +384,3 @@ async function icsReminder(){
 </script>
 </body>
 </html>
-<img width="512" height="512" alt="icon-512" src="https://github.com/user-attachments/assets/a6260edd-4728-40c5-8475-a1f399858a09" />
-<img width="192" height="192" alt="icon-192" src="https://github.com/user-attachments/assets/bc721ed1-8c0e-4de2-8514-c32d85d30ca0" />
