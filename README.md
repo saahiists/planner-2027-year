@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>2027 Telugu Planner</title>
+<title>2027 Planner</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -199,217 +199,217 @@ const THEMES=[
 ];
 const PAGE_PALETTE=["#fde8e4","#e8f3ea","#ece6f7","#fff3d6","#e3f1f6","#fbe6f0","#e9f2dc","#f8e8dc"];
 
-// Bilingual Telugu + English 2027 calendar entries from uploaded PDF (truncated PDF entries noted)
-const TELUGU_CAL_2027 = {
-  "2027-01-01": [["🎉", "ఆంగ్ల సంవత్సరాది / New Year"]],
-  "2027-01-03": [["🪷", "సఫల ఏకాదశి / Saphala Ekadashi"]],
-  "2027-01-05": [["🔱", "మాస శివరాత్రి, ప్రదోష వ్రతం, షబ్-ఎ-మేరాజ్ / Masa Shivaratri, Pradosha Vratam"]],
-  "2027-01-06": [["✨", "ఎపిఫని / Epiphany"]],
-  "2027-01-07": [["🌑", "అమావాస్య / Amavasya"]],
-  "2027-01-09": [["🌙", "చంద్రోదయం / Moonrise"]],
-  "2027-01-11": [["🙏", "చతుర్థి వ్రతం, సోమవారం వ్రతం / Chaturthi & Somavara Vratam"]],
-  "2027-01-12": [["🇮🇳", "స్వామి వివేకానంద జయంతి, నేషనల్ యూత్ డే / National Youth Day"]],
-  "2027-01-14": [["🌾", "భోగి, స్కంద షష్టి / Bhogi, Skanda Shashthi"]],
-  "2027-01-15": [["🪁", "మకర సంక్రాంతి / Makar Sankranti"]],
-  "2027-01-16": [["🐄", "కనుమ / Kanuma"]],
-  "2027-01-18": [["🪷", "పుష్య పుత్రద ఏకాదశి / Putrada Ekadashi"]],
-  "2027-01-20": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-01-22": [["🌕", "పౌర్ణమి, శ్రీ సత్యనారాయణ పూజ / Pournami, Satyanarayana Puja"]],
-  "2027-01-23": [["🇮🇳", "షబ్-ఎ-బరాత్, నేతాజీ జయంతి / Netaji Jayanti"]],
-  "2027-01-25": [["🐘", "సంకటహర చతుర్థి / Sankatahara Chaturthi"]],
-  "2027-01-26": [["🇮🇳", "రిపబ్లిక్ డే / Republic Day"]],
-  "2027-01-28": [["📜", "లాలా లజపతిరాయ్ జయంతి / Lala Lajpat Rai Jayanti"]],
-  "2027-01-30": [["🕯️", "మహాత్మాగాంధీ వర్ధంతి / Gandhi Punyatithi"]],
+// English-only 2027 calendar entries (festivals, vratams, tithis, sankramanas, jayantis)
+const CALENDAR_2027 = {
+  "2027-01-01": [["🎉", "New Year's Day"]],
+  "2027-01-03": [["🪷", "Saphala Ekadashi"]],
+  "2027-01-05": [["🔱", "Masa Shivaratri, Pradosha Vratam, Shab-e-Meraj"]],
+  "2027-01-06": [["✨", "Epiphany"]],
+  "2027-01-07": [["🌑", "Amavasya"]],
+  "2027-01-09": [["🌙", "Moonrise (Chandrodayam)"]],
+  "2027-01-11": [["🙏", "Chaturthi Vratam, Somavara Vratam"]],
+  "2027-01-12": [["🇮🇳", "Swami Vivekananda Jayanti, National Youth Day"]],
+  "2027-01-14": [["🌾", "Bhogi, Skanda Shashthi"]],
+  "2027-01-15": [["🪁", "Makar Sankranti"]],
+  "2027-01-16": [["🐄", "Kanuma"]],
+  "2027-01-18": [["🪷", "Pausha Putrada Ekadashi"]],
+  "2027-01-20": [["🔱", "Pradosha Vratam"]],
+  "2027-01-22": [["🌕", "Pournami, Sri Satyanarayana Puja, Pournami Vratam"]],
+  "2027-01-23": [["🇮🇳", "Shab-e-Barat, Netaji Jayanti"]],
+  "2027-01-25": [["🐘", "Sankatahara Chaturthi"]],
+  "2027-01-26": [["🇮🇳", "Republic Day"]],
+  "2027-01-28": [["📜", "Lala Lajpat Rai Jayanti"]],
+  "2027-01-30": [["🕯️", "Mahatma Gandhi Punyatithi"]],
 
-  "2027-02-02": [["🪷", "షట్టిల ఏకాదశి / Shattila Ekadashi"]],
-  "2027-02-03": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-02-04": [["🔱", "మాస శివరాత్రి / Masa Shivaratri"]],
-  "2027-02-06": [["🌑", "మౌని అమావాస్య / Mauni Amavasya"]],
-  "2027-02-07": [["🌙", "చంద్రోదయం, మాఘ గుప్త నవరాత్రి / Magha Gupta Navaratri"]],
-  "2027-02-08": [["🌙", "సోమవారం వ్రతం, రంజాన్ నెల ప్రారంభం / Ramzan Begins"]],
-  "2027-02-10": [["🌼", "చతుర్థి వ్రతం, గణేష్ జయంతి, సరస్వతి పూజ, వసంత పంచమి / Vasant Panchami"]],
-  "2027-02-12": [["🙏", "స్కంద షష్టి / Skanda Shashthi"]],
-  "2027-02-13": [["☀️", "రథసప్తమి, కుంభ సంక్రమణం / Ratha Saptami"]],
-  "2027-02-14": [["💗", "భీష్మాష్టమి, వాలెంటైన్స్ డే / Valentine's Day"]],
-  "2027-02-17": [["🪷", "జయ ఏకాదశి / Jaya Ekadashi"]],
-  "2027-02-18": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-02-20": [["🌕", "మాఘ పౌర్ణమి, శ్రీ సత్యనారాయణ పూజ / Magha Pournami"]],
-  "2027-02-24": [["🐘", "సంకటహర చతుర్థి / Sankatahara Chaturthi"]],
-  "2027-02-25": [["✨", "మెహెర్ బాబా జయంతి / Meher Baba Jayanti"]],
-  "2027-02-28": [["🔬", "నేషనల్ సైన్స్ డే / National Science Day"]],
+  "2027-02-02": [["🪷", "Shattila Ekadashi"]],
+  "2027-02-03": [["🔱", "Pradosha Vratam"]],
+  "2027-02-04": [["🔱", "Masa Shivaratri"]],
+  "2027-02-06": [["🌑", "Mauni Amavasya, Amavasya"]],
+  "2027-02-07": [["🌙", "Moonrise, Magha Gupta Navaratri"]],
+  "2027-02-08": [["🌙", "Somavara Vratam, Ramadan Begins"]],
+  "2027-02-10": [["🌼", "Chaturthi Vratam, Ganesh Jayanti, Saraswati Puja, Vasant Panchami"]],
+  "2027-02-12": [["🙏", "Skanda Shashthi"]],
+  "2027-02-13": [["☀️", "Ratha Saptami, Kumbha Sankramanam"]],
+  "2027-02-14": [["💗", "Bhishmashtami, Valentine's Day"]],
+  "2027-02-17": [["🪷", "Jaya Ekadashi"]],
+  "2027-02-18": [["🔱", "Pradosha Vratam"]],
+  "2027-02-20": [["🌕", "Magha Pournami, Sri Satyanarayana Puja, Pournami Vratam"]],
+  "2027-02-24": [["🐘", "Sankatahara Chaturthi"]],
+  "2027-02-25": [["✨", "Meher Baba Jayanti"]],
+  "2027-02-28": [["🔬", "National Science Day"]],
 
-  "2027-03-02": [["📜", "స్వామి దయానంద సరస్వతి జయంతి / Dayananda Saraswati Jayanti"]],
-  "2027-03-05": [["🔱", "జుమతుల్-విదా, ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-03-06": [["🔱", "మాస శివరాత్రి, మహాశివరాత్రి / Maha Shivaratri"]],
-  "2027-03-08": [["🌑", "అమావాస్య, సోమవారం వ్రతం / Amavasya"]],
-  "2027-03-09": [["🌙", "చంద్రోదయం / Moonrise"]],
-  "2027-03-10": [["🌙", "ఈద్-ఉల్-ఫితర్ / Eid-ul-Fitr"]],
-  "2027-03-12": [["🙏", "చతుర్థి వ్రతం / Chaturthi Vratam"]],
-  "2027-03-14": [["🙏", "స్కంద షష్టి / Skanda Shashthi"]],
-  "2027-03-15": [["☀️", "మీన సంక్రమణం / Meena Sankramanam"]],
-  "2027-03-16": [["📜", "పొట్టి శ్రీరాములు జయంతి / Potti Sriramulu Jayanti"]],
-  "2027-03-20": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-03-21": [["🔥", "తాటాకు ఆదివారం, హోలిక దహన్ / Holika Dahan"]],
-  "2027-03-22": [["🎨", "పౌర్ణమి, హోలీ, శ్రీ సత్యనారాయణ పూజ / Holi, Pournami"]],
-  "2027-03-25": [["🐘", "సంకటహర చతుర్థి / Sankatahara Chaturthi"]],
-  "2027-03-26": [["✝️", "గుడ్ ఫ్రైడే / Good Friday"]],
-  "2027-03-28": [["🐣", "ఈస్టర్ / Easter"]],
+  "2027-03-02": [["📜", "Swami Dayananda Saraswati Jayanti"]],
+  "2027-03-05": [["🔱", "Jumat-ul-Wida, Pradosha Vratam"]],
+  "2027-03-06": [["🔱", "Masa Shivaratri, Maha Shivaratri, Shab-e-Qadr"]],
+  "2027-03-08": [["🌑", "Amavasya, Somavara Vratam"]],
+  "2027-03-09": [["🌙", "Moonrise (Chandrodayam)"]],
+  "2027-03-10": [["🌙", "Eid-ul-Fitr"]],
+  "2027-03-12": [["🙏", "Chaturthi Vratam"]],
+  "2027-03-14": [["🙏", "Skanda Shashthi"]],
+  "2027-03-15": [["☀️", "Meena Sankramanam"]],
+  "2027-03-16": [["📜", "Potti Sriramulu Jayanti"]],
+  "2027-03-20": [["🔱", "Pradosha Vratam"]],
+  "2027-03-21": [["🔥", "Palm Sunday, Holika Dahan"]],
+  "2027-03-22": [["🎨", "Pournami, Holi, Sri Satyanarayana Puja, Pournami Vratam"]],
+  "2027-03-25": [["🐘", "Sankatahara Chaturthi"]],
+  "2027-03-26": [["✝️", "Good Friday"]],
+  "2027-03-28": [["🐣", "Easter"]],
 
-  "2027-04-01": [["😄", "ఏప్రిల్ ఫూల్ / April Fools' Day"]],
-  "2027-04-02": [["🪷", "పాపమోచని ఏకాదశి / Papamochani Ekadashi"]],
-  "2027-04-04": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-04-05": [["🔱", "మాస శివరాత్రి, బాబూ జగజ్జీవన్ రామ్ జయంతి / Babu Jagjivan Ram Jayanti"]],
-  "2027-04-06": [["🌑", "అమావాస్య / Amavasya"]],
-  "2027-04-07": [["🌿", "ఉగాడి, చైత్ర నవరాత్రి ప్రారంభం, వరల్డ్ హెల్త్ డే / Ugadi, Chaitra Navaratri"]],
-  "2027-04-08": [["🌙", "చంద్రోదయం / Moonrise"]],
-  "2027-04-09": [["🐟", "మత్స్య జయంతి / Matsya Jayanti"]],
-  "2027-04-10": [["🙏", "చతుర్థి వ్రతం / Chaturthi Vratam"]],
-  "2027-04-11": [["📜", "జ్యోతిరావు ఫూలే జయంతి / Jyotirao Phule Jayanti"]],
-  "2027-04-12": [["🙏", "సోమవారం వ్రతం, స్కంద షష్టి / Skanda Shashthi"]],
-  "2027-04-14": [["☀️", "మేష సంక్రమణం, అంబెడ్కర్ జయంతి / Ambedkar Jayanti"]],
-  "2027-04-15": [["🏹", "శ్రీ రామనవమి / Sri Rama Navami"]],
-  "2027-04-17": [["🪷", "కామద ఏకాదశి / Kamada Ekadashi"]],
-  "2027-04-18": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-04-20": [["🌕", "చైత్ర పూర్ణమి, హనుమజ్జయంతి / Hanuman Jayanti"]],
-  "2027-04-22": [["ℹ️", "PDF entry blank on this date / వివరాలు ఖాళీ"]],
-  "2027-04-24": [["🐘", "సంకటహర చతుర్థి / Sankatahara Chaturthi"]],
+  "2027-04-01": [["😄", "April Fools' Day"]],
+  "2027-04-02": [["🪷", "Papamochani Ekadashi"]],
+  "2027-04-04": [["🔱", "Pradosha Vratam"]],
+  "2027-04-05": [["🔱", "Masa Shivaratri, Babu Jagjivan Ram Jayanti"]],
+  "2027-04-06": [["🌑", "Amavasya"]],
+  "2027-04-07": [["🌿", "Ugadi, Chaitra Navaratri Begins, World Health Day"]],
+  "2027-04-08": [["🌙", "Moonrise (Chandrodayam)"]],
+  "2027-04-09": [["🐟", "Matsya Jayanti"]],
+  "2027-04-10": [["🙏", "Chaturthi Vratam"]],
+  "2027-04-11": [["📜", "Jyotirao Phule Jayanti"]],
+  "2027-04-12": [["🙏", "Somavara Vratam, Skanda Shashthi"]],
+  "2027-04-14": [["☀️", "Mesha Sankramanam, Ambedkar Jayanti"]],
+  "2027-04-15": [["🏹", "Sri Rama Navami"]],
+  "2027-04-17": [["🪷", "Kamada Ekadashi"]],
+  "2027-04-18": [["🔱", "Pradosha Vratam"]],
+  "2027-04-20": [["🌕", "Pournami, Chaitra Pournami, Hanuman Jayanti, Sri Satyanarayana Puja"]],
+  "2027-04-22": [["ℹ️", "Blank entry in source calendar"]],
+  "2027-04-24": [["🐘", "Sankatahara Chaturthi"]],
 
-  "2027-05-01": [["🛠️", "మే డే / May Day"]],
-  "2027-05-02": [["🪷", "వరూధిని ఏకాదశి / Varuthini Ekadashi"]],
-  "2027-05-04": [["🔱", "మాస శివరాత్రి, ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-05-06": [["🌑", "అమావాస్య / Amavasya"]],
-  "2027-05-07": [["🌙", "చంద్రోదయం / Moonrise"]],
-  "2027-05-08": [["📜", "పరశురామ జయంతి / Parashurama Jayanti"]],
-  "2027-05-09": [["✨", "చతుర్థి వ్రతం, అక్షయ తృతీయ, మాతృ దినోత్సవం / Akshaya Tritiya, Mother's Day"]],
-  "2027-05-10": [["🙏", "సోమవారం వ్రతం, స్కంద షష్టి / Skanda Shashthi"]],
-  "2027-05-13": [["🌸", "శ్రీ శ్రీ రవిశంకర్ జయంతి / Sri Sri Ravi Shankar Jayanti"]],
-  "2027-05-15": [["☀️", "వృషభ సంక్రాంతి / Vrishabha Sankramanam"]],
-  "2027-05-16": [["🪷", "మోహిని ఏకాదశి / Mohini Ekadashi"]],
-  "2027-05-17": [["🌙", "ప్రదోష వ్రతం, సోమా ప్రదోష వ్రతం, బక్రీద్ / Bakrid"]],
-  "2027-05-18": [["🦁", "నృసింహ జయంతి / Narasimha Jayanti"]],
-  "2027-05-20": [["🌕", "పౌర్ణమి, శ్రీ కూర్మ జయంతి, బుద్ధ పూర్ణిమ / Buddha Pournami"]],
-  "2027-05-24": [["🐘", "సంకటహర చతుర్థి / Sankatahara Chaturthi"]],
+  "2027-05-01": [["🛠️", "May Day"]],
+  "2027-05-02": [["🪷", "Varuthini Ekadashi"]],
+  "2027-05-04": [["🔱", "Masa Shivaratri, Pradosha Vratam"]],
+  "2027-05-06": [["🌑", "Amavasya"]],
+  "2027-05-07": [["🌙", "Moonrise (Chandrodayam)"]],
+  "2027-05-08": [["📜", "Parashurama Jayanti"]],
+  "2027-05-09": [["✨", "Chaturthi Vratam, Akshaya Tritiya, Mother's Day"]],
+  "2027-05-10": [["🙏", "Somavara Vratam, Skanda Shashthi"]],
+  "2027-05-13": [["🌸", "Sri Sri Ravi Shankar Jayanti"]],
+  "2027-05-15": [["☀️", "Vrishabha Sankranti"]],
+  "2027-05-16": [["🪷", "Mohini Ekadashi"]],
+  "2027-05-17": [["🌙", "Pradosha Vratam, Soma Pradosha Vratam, Bakrid"]],
+  "2027-05-18": [["🦁", "Narasimha Jayanti"]],
+  "2027-05-20": [["🌕", "Pournami, Sri Kurma Jayanti, Buddha Pournami, Sri Satyanarayana Puja"]],
+  "2027-05-24": [["🐘", "Sankatahara Chaturthi"]],
 
-  "2027-06-01": [["🪷", "అపార ఏకాదశి / Apara Ekadashi"]],
-  "2027-06-02": [["🎉", "తెలంగాణ రాష్ట్ర అవతరణ దినోత్సవం, ప్రదోష వ్రతం / Telangana Formation Day"]],
-  "2027-06-03": [["🔱", "మాస శివరాత్రి / Masa Shivaratri"]],
-  "2027-06-04": [["🌑", "అమావాస్య / Amavasya"]],
-  "2027-06-05": [["🌱", "చంద్రోదయం, పర్యావరణ దినోత్సవం / World Environment Day"]],
-  "2027-06-06": [["🌙", "ఇస్లామీయ సంవత్సరాది / Islamic New Year"]],
-  "2027-06-07": [["🙏", "సోమవారం వ్రతం / Somavara Vratam"]],
-  "2027-06-08": [["🙏", "చతుర్థి వ్రతం / Chaturthi Vratam"]],
-  "2027-06-09": [["🙏", "శీతల షష్టి, స్కంద షష్టి / Shitala & Skanda Shashthi"]],
-  "2027-06-14": [["🪷", "నిర్జల ఏకాదశి / Nirjala Ekadashi"]],
-  "2027-06-15": [["☀️", "మిథున సంక్రమణం, అషూరా / Ashura"]],
-  "2027-06-16": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-06-18": [["🌕", "వట సావిత్రి పూర్ణిమ, సత్యనారాయణ వ్రతం / Vat Savitri Pournami"]],
-  "2027-06-20": [["💙", "ఫాదర్స్ డే / Father's Day"]],
-  "2027-06-22": [["🐘", "అంగారకి సంకష్టి చతుర్థి / Angaraki Sankashti Chaturthi"]],
+  "2027-06-01": [["🪷", "Apara Ekadashi"]],
+  "2027-06-02": [["🎉", "Telangana Formation Day, Pradosha Vratam"]],
+  "2027-06-03": [["🔱", "Masa Shivaratri"]],
+  "2027-06-04": [["🌑", "Amavasya"]],
+  "2027-06-05": [["🌱", "Moonrise, World Environment Day"]],
+  "2027-06-06": [["🌙", "Islamic New Year"]],
+  "2027-06-07": [["🙏", "Somavara Vratam"]],
+  "2027-06-08": [["🙏", "Chaturthi Vratam"]],
+  "2027-06-09": [["🙏", "Shitala Shashthi, Skanda Shashthi"]],
+  "2027-06-14": [["🪷", "Nirjala Ekadashi"]],
+  "2027-06-15": [["☀️", "Mithuna Sankramanam, Ashura"]],
+  "2027-06-16": [["🔱", "Pradosha Vratam"]],
+  "2027-06-18": [["🌕", "Pournami, Vat Savitri Pournami, Satyanarayana Vratam"]],
+  "2027-06-20": [["💙", "Father's Day"]],
+  "2027-06-22": [["🐘", "Angaraki Sankashti Chaturthi, Sankatahara Chaturthi"]],
 
-  "2027-07-01": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-07-02": [["🔱", "మాస శివరాత్రి / Masa Shivaratri"]],
-  "2027-07-03": [["✝️", "సెయింట్ థామస్ డే / St. Thomas Day"]],
-  "2027-07-04": [["🌑", "ఆషాఢ గుప్త నవరాత్రి, అల్లూరి సీతారామరాజు జయంతి / Alluri Jayanti"]],
-  "2027-07-05": [["🛕", "చంద్రోదయం, పూరీ జగన్నాథ రథోత్సవం / Rath Yatra"]],
-  "2027-07-07": [["🙏", "చతుర్థి వ్రతం / Chaturthi Vratam"]],
-  "2027-07-08": [["🙏", "కుమార షష్ఠి / Kumara Shashthi"]],
-  "2027-07-09": [["🙏", "స్కంద షష్టి / Skanda Shashthi"]],
-  "2027-07-11": [["🌍", "ప్రపంచ జనాభా దినోత్సవం / World Population Day"]],
-  "2027-07-14": [["🪷", "శయన ఏకాదశి / Shayana Ekadashi"]],
-  "2027-07-15": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-07-17": [["☀️", "కర్కాటక సంక్రమణం / Karkataka Sankramanam"]],
-  "2027-07-18": [["🌕", "వ్యాస పూజ, గురు పూర్ణిమ / Guru Pournami"]],
-  "2027-07-22": [["🐘", "సంకటహర చతుర్థి / Sankatahara Chaturthi"]],
-  "2027-07-29": [["🪷", "కామిక ఏకాదశి / Kamika Ekadashi"]],
+  "2027-07-01": [["🔱", "Pradosha Vratam"]],
+  "2027-07-02": [["🔱", "Masa Shivaratri"]],
+  "2027-07-03": [["✝️", "St. Thomas Day"]],
+  "2027-07-04": [["🌑", "Amavasya, Ashadha Gupta Navaratri, Alluri Sitarama Raju Jayanti"]],
+  "2027-07-05": [["🛕", "Moonrise, Somavara Vratam, Puri Jagannath Rath Yatra"]],
+  "2027-07-07": [["🙏", "Chaturthi Vratam"]],
+  "2027-07-08": [["🙏", "Kumara Shashthi"]],
+  "2027-07-09": [["🙏", "Skanda Shashthi"]],
+  "2027-07-11": [["🌍", "World Population Day"]],
+  "2027-07-14": [["🪷", "Shayana Ekadashi"]],
+  "2027-07-15": [["🔱", "Pradosha Vratam"]],
+  "2027-07-17": [["☀️", "Karkataka Sankramanam"]],
+  "2027-07-18": [["🌕", "Vyasa Puja, Guru Pournami, Pournami, Sri Satyanarayana Puja"]],
+  "2027-07-22": [["🐘", "Sankatahara Chaturthi"]],
+  "2027-07-29": [["🪷", "Kamika Ekadashi"]],
 
-  "2027-08-01": [["🤝", "స్నేహితుల దినోత్సవం / Friendship Day"]],
-  "2027-08-02": [["🌑", "అమావాస్య, సోమవారం వ్రతం / Amavasya"]],
-  "2027-08-03": [["🌙", "చంద్రోదయం / Moonrise"]],
-  "2027-08-05": [["🙏", "చతుర్థి వ్రతం / Chaturthi Vratam"]],
-  "2027-08-06": [["🐍", "నాగ పంచమి / Naga Panchami"]],
-  "2027-08-07": [["🙏", "స్కంద షష్టి / Skanda Shashthi"]],
-  "2027-08-12": [["🪷", "శ్రావణ పుత్రద ఏకాదశి / Putrada Ekadashi"]],
-  "2027-08-13": [["🪔", "వరలక్ష్మి వ్రతం / Varalakshmi Vratam"]],
-  "2027-08-14": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-08-15": [["🇮🇳", "భారత స్వాతంత్య్ర దినోత్సవం, మిలాద్-ఉన్-నబీ / Independence Day"]],
-  "2027-08-16": [["🌕", "శ్రీ సత్యనారాయణ పూజ, పౌర్ణమి వ్రతం / Satyanarayana Puja"]],
-  "2027-08-17": [["🧵", "పౌర్ణమి, సింహ సంక్రమణం, రాఖీ / Raksha Bandhan"]],
-  "2027-08-19": [["📷", "ప్రపంచ ఛాయాచిత్ర దినోత్సవం / World Photography Day"]],
-  "2027-08-20": [["🐘", "సంకటహర చతుర్థి / Sankatahara Chaturthi"]],
-  "2027-08-22": [["🙏", "రక్షా పంచమి / Raksha Panchami"]],
-  "2027-08-25": [["🦚", "శ్రీ కృష్ణ జన్మాష్టమి / Krishna Janmashtami"]],
-  "2027-08-29": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-08-30": [["🔱", "మాస శివరాత్రి / Masa Shivaratri"]],
-  "2027-08-31": [["🌾", "పొలాల అమావాస్య / Polala Amavasya"]],
+  "2027-08-01": [["🤝", "Friendship Day"]],
+  "2027-08-02": [["🌑", "Amavasya, Somavara Vratam"]],
+  "2027-08-03": [["🌙", "Moonrise (Chandrodayam)"]],
+  "2027-08-05": [["🙏", "Chaturthi Vratam"]],
+  "2027-08-06": [["🐍", "Naga Panchami"]],
+  "2027-08-07": [["🙏", "Skanda Shashthi"]],
+  "2027-08-12": [["🪷", "Shravana Putrada Ekadashi"]],
+  "2027-08-13": [["🪔", "Varalakshmi Vratam"]],
+  "2027-08-14": [["🔱", "Pradosha Vratam"]],
+  "2027-08-15": [["🇮🇳", "Indian Independence Day, Milad-un-Nabi"]],
+  "2027-08-16": [["🌕", "Sri Satyanarayana Puja, Pournami Vratam"]],
+  "2027-08-17": [["🧵", "Pournami, Simha Sankramanam, Raksha Bandhan"]],
+  "2027-08-19": [["📷", "World Photography Day"]],
+  "2027-08-20": [["🐘", "Sankatahara Chaturthi"]],
+  "2027-08-22": [["🙏", "Raksha Panchami"]],
+  "2027-08-25": [["🦚", "Sri Krishna Janmashtami"]],
+  "2027-08-29": [["🔱", "Pradosha Vratam"]],
+  "2027-08-30": [["🔱", "Masa Shivaratri"]],
+  "2027-08-31": [["🌾", "Polala Amavasya, Amavasya"]],
 
-  "2027-09-01": [["🌙", "చంద్రోదయం / Moonrise"]],
-  "2027-09-03": [["🐗", "వరాహ జయంతి / Varaha Jayanti"]],
-  "2027-09-04": [["🐘", "చతుర్థి వ్రతం, వినాయక చవితి, ఋషి పంచమి / Vinayaka Chavithi"]],
-  "2027-09-05": [["📚", "గురు పూజోత్సవం / Teachers' Day"]],
-  "2027-09-06": [["🙏", "స్కంద షష్టి, సోమవారం వ్రతం / Skanda Shashthi"]],
-  "2027-09-07": [["🪔", "మహాలక్ష్మి వ్రతం / Mahalakshmi Vratam"]],
-  "2027-09-08": [["🌸", "రాధాష్టమి / Radhashtami"]],
-  "2027-09-11": [["🪷", "పార్శ్వ ఏకాదశి / Parsva Ekadashi"]],
-  "2027-09-13": [["🔱", "ప్రదోష వ్రతం, సోమా ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-09-14": [["🌊", "అనంత పద్మనాభ వ్రతం, గణేష్ నిమజ్జనం / Ganesh Visarjan"]],
-  "2027-09-15": [["🌕", "పౌర్ణమి, శ్రీ సత్యనారాయణ పూజ / Pournami"]],
-  "2027-09-16": [["🕯️", "మహాలయ పక్ష ప్రారంభం / Mahalaya Paksha Begins"]],
-  "2027-09-17": [["⚙️", "విశ్వకర్మ జయంతి, కన్య సంక్రాంతి / Vishwakarma Jayanti"]],
-  "2027-09-19": [["🐘", "సంకటహర చతుర్థి / Sankatahara Chaturthi"]],
-  "2027-09-20": [["🕯️", "మహాభరణి / Mahabharani"]],
-  "2027-09-23": [["🪔", "మహాలక్ష్మి వ్రతం సమాప్తి, మధ్య అష్టమి / Madhya Ashtami"]],
-  "2027-09-26": [["🪷", "ఇందిర ఏకాదశి / Indira Ekadashi"]],
-  "2027-09-27": [["🔱", "ప్రదోష వ్రతం, ప్రపంచ పర్యాటక దినోత్సవం / World Tourism Day"]],
-  "2027-09-28": [["🔱", "మాస శివరాత్రి / Masa Shivaratri"]],
-  "2027-09-29": [["🌑", "మహాలయ అమావాస్య / Mahalaya Amavasya"]],
-  "2027-09-30": [["🌼", "దేవి శరన్నవరాత్రి ప్రారంభం, బతుకమ్మ ప్రారంభం / Navaratri & Bathukamma Begins"]],
+  "2027-09-01": [["🌙", "Moonrise (Chandrodayam)"]],
+  "2027-09-03": [["🐗", "Varaha Jayanti"]],
+  "2027-09-04": [["🐘", "Chaturthi Vratam, Vinayaka Chavithi, Rishi Panchami"]],
+  "2027-09-05": [["📚", "Teachers' Day"]],
+  "2027-09-06": [["🙏", "Skanda Shashthi, Somavara Vratam"]],
+  "2027-09-07": [["🪔", "Mahalakshmi Vratam"]],
+  "2027-09-08": [["🌸", "Radhashtami"]],
+  "2027-09-11": [["🪷", "Parsva Ekadashi"]],
+  "2027-09-13": [["🔱", "Pradosha Vratam, Soma Pradosha Vratam"]],
+  "2027-09-14": [["🌊", "Ananta Padmanabha Vratam, Ganesh Visarjan"]],
+  "2027-09-15": [["🌕", "Pournami, Sri Satyanarayana Puja, Pournami Vratam"]],
+  "2027-09-16": [["🕯️", "Mahalaya Paksha Begins"]],
+  "2027-09-17": [["⚙️", "Vishwakarma Jayanti, Kanya Sankranti"]],
+  "2027-09-19": [["🐘", "Sankatahara Chaturthi"]],
+  "2027-09-20": [["🕯️", "Mahabharani"]],
+  "2027-09-23": [["🪔", "Mahalakshmi Vratam Concludes, Madhya Ashtami"]],
+  "2027-09-26": [["🪷", "Indira Ekadashi"]],
+  "2027-09-27": [["🔱", "Pradosha Vratam, World Tourism Day, Soma Pradosha Vratam"]],
+  "2027-09-28": [["🔱", "Masa Shivaratri"]],
+  "2027-09-29": [["🌑", "Mahalaya Amavasya"]],
+  "2027-09-30": [["🌼", "Devi Sharad Navaratri Begins, Bathukamma Begins"]],
 
-  "2027-10-01": [["🌙", "చంద్రోదయం / Moonrise"]],
-  "2027-10-02": [["🇮🇳", "గాంధీ జయంతి, లాల్ బహదూర్ శాస్త్రి జయంతి / Gandhi Jayanti"]],
-  "2027-10-03": [["🙏", "చతుర్థి వ్రతం / Chaturthi Vratam"]],
-  "2027-10-04": [["🙏", "లలితా పంచమి, సోమవారం వ్రతం, ప్రపంచ జంతు దినోత్సవం"]],
-  "2027-10-05": [["🙏", "స్కంద షష్టి / Skanda Shashthi"]],
-  "2027-10-06": [["🌺", "దుర్గ పూజ, సరస్వతి పూజ ప్రారంభం / Durga Puja Begins"]],
-  "2027-10-07": [["📚", "సరస్వతి పూజ, దుర్గాష్టమి / Saraswati Puja, Durgashtami"]],
-  "2027-10-08": [["🌺", "మహానవమి / Mahanavami"]],
-  "2027-10-09": [["🏹", "విజయదశమి / Vijayadashami"]],
-  "2027-10-12": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-10-15": [["🌕", "వాల్మీకి జయంతి, పౌర్ణమి / Valmiki Jayanti, Pournami"]],
-  "2027-10-18": [["☀️", "తులా సంక్రమణం, కార్వా చౌత్, సంకటహర చతుర్థి / Karwa Chauth"]],
-  "2027-10-25": [["🪷", "రమ ఏకాదశి / Rama Ekadashi"]],
-  "2027-10-26": [["🪷", "వైష్ణవ రమ ఏకాదశి / Vaishnava Rama Ekadashi"]],
-  "2027-10-27": [["🪔", "ధన్తేరస్, మాస శివరాత్రి, ప్రదోష వ్రతం / Dhanteras"]],
-  "2027-10-29": [["🪔", "దీపావళి / Diwali"]],
+  "2027-10-01": [["🌙", "Moonrise (Chandrodayam)"]],
+  "2027-10-02": [["🇮🇳", "Gandhi Jayanti, Lal Bahadur Shastri Jayanti"]],
+  "2027-10-03": [["🙏", "Chaturthi Vratam"]],
+  "2027-10-04": [["🙏", "Lalitha Panchami, Somavara Vratam, World Animal Day"]],
+  "2027-10-05": [["🙏", "Skanda Shashthi"]],
+  "2027-10-06": [["🌺", "Durga Puja, Saraswati Puja Begins"]],
+  "2027-10-07": [["📚", "Saraswati Puja, Durgashtami"]],
+  "2027-10-08": [["🌺", "Mahanavami"]],
+  "2027-10-09": [["🏹", "Vijayadashami"]],
+  "2027-10-12": [["🔱", "Pradosha Vratam"]],
+  "2027-10-15": [["🌕", "Valmiki Jayanti, Sri Satyanarayana Puja, Pournami"]],
+  "2027-10-18": [["☀️", "Tula Sankramanam, Karwa Chauth, Sankatahara Chaturthi"]],
+  "2027-10-25": [["🪷", "Rama Ekadashi"]],
+  "2027-10-26": [["🪷", "Vaishnava Rama Ekadashi"]],
+  "2027-10-27": [["🪔", "Dhanteras, Masa Shivaratri, Pradosha Vratam"]],
+  "2027-10-29": [["🪔", "Diwali"]],
 
-  "2027-11-01": [["🙏", "సోమవారం వ్రతం / Somavara Vratam"]],
-  "2027-11-02": [["🙏", "చతుర్థి వ్రతం / Chaturthi Vratam"]],
-  "2027-11-04": [["☀️", "స్కంద షష్టి, సూర్య షష్టి / Chhath / Surya Shashthi"]],
-  "2027-11-06": [["🐄", "గోపాష్టమి / Gopashtami"]],
-  "2027-11-10": [["🪷", "ప్రబోధిని ఏకాదశి, కార్తీక శుద్ధ ఏకాదశి / Prabodhini Ekadashi"]],
-  "2027-11-12": [["🔱", "విశ్వేశ్వర వ్రతం / Vishweshwara Vratam"]],
-  "2027-11-13": [["🌕", "శ్రీ సత్యనారాయణ పూజ, పౌర్ణమి వ్రతం / Satyanarayana Puja"]],
-  "2027-11-14": [["🌕", "బాలల దినోత్సవం, గురు నానక్ జయంతి, కార్తీక పౌర్ణమి / Guru Nanak Jayanti"]],
-  "2027-11-16": [["🙏", "సౌభాగ్య సుందరి / Saubhagya Sundari"]],
-  "2027-11-17": [["☀️", "సంకటహర చతుర్థి, వృశ్చిక సంక్రమణం / Vrishchika Sankramanam"]],
-  "2027-11-23": [["🌸", "శ్రీ సత్యసాయిబాబా జయంతి / Sathya Sai Baba Jayanti"]],
-  "2027-11-24": [["🪷", "ఉత్పన్న ఏకాదశి / Utpanna Ekadashi"]],
-  "2027-11-25": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-11-26": [["🔱", "మాస శివరాత్రి / Masa Shivaratri"]],
-  "2027-11-27": [["🌑", "అమావాస్య / Amavasya"]],
-  "2027-11-29": [["🌙", "చంద్రోదయం, సోమవారం వ్రతం / Moonrise"]],
+  "2027-11-01": [["🙏", "Somavara Vratam"]],
+  "2027-11-02": [["🙏", "Chaturthi Vratam"]],
+  "2027-11-04": [["☀️", "Skanda Shashthi, Surya Shashthi"]],
+  "2027-11-06": [["🐄", "Gopashtami"]],
+  "2027-11-10": [["🪷", "Prabodhini Ekadashi, Kartika Shuddha Ekadashi"]],
+  "2027-11-12": [["🔱", "Vishweshwara Vratam"]],
+  "2027-11-13": [["🌕", "Sri Satyanarayana Puja, Pournami Vratam"]],
+  "2027-11-14": [["🌕", "Children's Day, Guru Nanak Jayanti, Kartika Pournami, Jawaharlal Nehru Jayanti"]],
+  "2027-11-16": [["🙏", "Saubhagya Sundari Vratam"]],
+  "2027-11-17": [["☀️", "Sankatahara Chaturthi, Vrishchika Sankramanam"]],
+  "2027-11-23": [["🌸", "Sri Sathya Sai Baba Jayanti"]],
+  "2027-11-24": [["🪷", "Utpanna Ekadashi"]],
+  "2027-11-25": [["🔱", "Pradosha Vratam"]],
+  "2027-11-26": [["🔱", "Masa Shivaratri"]],
+  "2027-11-27": [["🌑", "Amavasya"]],
+  "2027-11-29": [["🌙", "Moonrise, Somavara Vratam"]],
 
-  "2027-12-01": [["🎗️", "ఎయిడ్స్ డే / World AIDS Day"]],
-  "2027-12-02": [["🙏", "చతుర్థి వ్రతం / Chaturthi Vratam"]],
-  "2027-12-04": [["🙏", "స్కంద షష్టి / Skanda Shashthi"]],
-  "2027-12-09": [["📖", "గీతా జయంతి, మోక్షద ఏకాదశి / Gita Jayanti, Mokshada Ekadashi"]],
-  "2027-12-11": [["🔱", "ప్రదోష వ్రతం / Pradosha Vratam"]],
-  "2027-12-13": [["🌕", "శ్రీ సత్యనారాయణ పూజ, పౌర్ణమి / Pournami"]],
-  "2027-12-16": [["☀️", "ధనుస్సంక్రమణం, సంకటహర చతుర్థి / Dhanu Sankramanam"]],
-  "2027-12-23": [["🪷", "సఫల ఏకాదశి / Saphala Ekadashi"]],
-  "2027-12-24": [["🎄", "క్రిస్మస్ ఈవ్ / Christmas Eve"]],
-  "2027-12-25": [["🎄", "మాస శివరాత్రి, ప్రదోష వ్రతం, క్రిస్మస్ / Christmas"]],
-  "2027-12-27": [["🌑", "అమావాస్య, సోమవారం వ్రతం / Amavasya"]],
-  "2027-12-29": [["🌙", "చంద్రోదయం / Moonrise"]]
+  "2027-12-01": [["🎗️", "World AIDS Day"]],
+  "2027-12-02": [["🙏", "Chaturthi Vratam"]],
+  "2027-12-04": [["🙏", "Skanda Shashthi"]],
+  "2027-12-09": [["📖", "Gita Jayanti, Mokshada Ekadashi"]],
+  "2027-12-11": [["🔱", "Pradosha Vratam"]],
+  "2027-12-13": [["🌕", "Sri Satyanarayana Puja, Pournami Vratam, Pournami"]],
+  "2027-12-16": [["☀️", "Dhanu Sankramanam, Sankatahara Chaturthi"]],
+  "2027-12-23": [["🪷", "Saphala Ekadashi"]],
+  "2027-12-24": [["🎄", "Christmas Eve"]],
+  "2027-12-25": [["🎄", "Masa Shivaratri, Pradosha Vratam, Christmas"]],
+  "2027-12-27": [["🌑", "Amavasya, Somavara Vratam"]],
+  "2027-12-29": [["🌙", "Moonrise (Chandrodayam)"]]
 };
 
 const QUOTES=["I am exactly where I need to be.","Small steps, steady growth.","Bloom at your own pace.","Today is a fresh page.","Calm mind, clear plan.","Grow through what you go through.","Breathe. Plan. Begin.","Every day is a new season.","Progress, not perfection.","Gather your thoughts, plant your day.","Soft focus, strong roots.","New year, same gentle you."];
@@ -436,11 +436,11 @@ function saveBirthdays(list){save("birthdays_2027",list);}
 function getDayEvents(y,m,d){
   const k=key(y,m,d);
   const items=[];
-  const festList=TELUGU_CAL_2027[k]||[];
+  const festList=CALENDAR_2027[k]||[];
   festList.forEach(([ic,label])=>items.push({type:"fest",icon:ic,label}));
   const mmdd=pad(m+1)+"-"+pad(d);
   getBirthdays().filter(b=>b.mmdd===mmdd).forEach(b=>{
-    items.push({type:"bday",icon:"🎂",label:`${b.name} — Birthday / పుట్టినరోజు`});
+    items.push({type:"bday",icon:"🎂",label:`${b.name} — Birthday`});
   });
   return items;
 }
@@ -462,7 +462,7 @@ function showEventPopup(y,m,d,forceShow=false){
   if(!todayEvs.length && !upcoming.length){
     if(forceShow){
       document.getElementById('modalTitle').textContent=`${MONTHS[m]} ${d}, ${y}`;
-      document.getElementById('modalBody').innerHTML="No Telugu calendar entries, birthdays, or upcoming previews in the next 2 days.";
+      document.getElementById('modalBody').innerHTML="No calendar events, birthdays, or upcoming previews in the next 2 days.";
       document.getElementById('eventModal').classList.add('open');
     }
     return;
@@ -562,11 +562,9 @@ function renderMonth(){
   <div class="view">
     <div class="toolbar">
       <button class="pillbtn primary" onclick="openBirthdayModal()">🎂 Birthdays</button>
-      <button class="pillbtn" onclick="exportBackup()">⬇ Export JSON</button>
-      <label class="pillbtn" style="cursor:pointer;">⬆ Import JSON<input type="file" accept="application/json" style="display:none" onchange="importBackup(event)"></label>
     </div>
     <div class="card"><div class="month-grid">${cells}</div></div>
-    <div class="card"><h2>Telugu Calendar & Birthdays</h2>${listHtml}</div>
+    <div class="card"><h2>Festivals, Observances & Birthdays</h2>${listHtml}</div>
   </div>`;
   setActiveNav('month'); spawnAmbient();
 }
@@ -708,7 +706,7 @@ function renderNotes(){
     <div class="notes-frame">
       <div class="washi-bar"><span>${flower} ${MONTHS[cur.m]} Theme Notes</span><span>${motif} ✨</span></div>
       <div class="notes-corners" data-motif="${flower} ${motif}">
-        <textarea rows="18" class="lined" oninput="save('${nk}',this.value)" placeholder="Write your monthly ideas, reflections, or Telugu notes...">${val}</textarea>
+        <textarea rows="18" class="lined" oninput="save('${nk}',this.value)" placeholder="Write your monthly ideas, reflections, or notes...">${val}</textarea>
       </div>
     </div>
   </div>`;
@@ -759,31 +757,6 @@ function renderPages(){
     ${html||'<div class="card">No pages yet — add one above.</div>'}
   </div>`;
   setActiveNav('pages'); spawnAmbient();
-}
-
-function exportBackup(){
-  const dump={};
-  for(let i=0;i<localStorage.length;i++){
-    const k=localStorage.key(i);
-    dump[k]=ls(k);
-  }
-  const blob=new Blob([JSON.stringify(dump,null,2)],{type:"application/json"});
-  const url=URL.createObjectURL(blob);
-  const a=document.createElement('a');
-  a.href=url; a.download="2027-telugu-planner-backup.json"; a.click();
-  URL.revokeObjectURL(url);
-}
-function importBackup(e){
-  const file=e.target.files[0]; if(!file)return;
-  const reader=new FileReader();
-  reader.onload=()=>{
-    try{
-      const dump=JSON.parse(reader.result);
-      Object.entries(dump).forEach(([k,v])=>save(k,v));
-      if(view==="month")renderMonth(); else if(view==="day")renderDay(); else if(view==="pages")renderPages();
-    }catch(err){}
-  };
-  reader.readAsText(file);
 }
 
 function setActiveNav(v){
