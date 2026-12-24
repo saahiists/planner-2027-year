@@ -71,7 +71,6 @@ textarea.lined{background-image:repeating-linear-gradient(to bottom,transparent,
 .festival-tag{font-size:.72em;background:var(--accent);color:#fff;padding:3px 9px;border-radius:12px;display:inline-block;margin:2px 4px 2px 0;}
 .bday-tag{font-size:.72em;background:#7c5295;color:#fff;padding:3px 9px;border-radius:12px;display:inline-block;margin:2px 4px 2px 0;}
 .event-list{margin:6px 0 0;padding-left:18px;font-size:.85em;line-height:1.45;}
-.habit-grid{display:grid;grid-template-columns:120px repeat(7,1fr);gap:4px;align-items:center;margin-bottom:10px;}
 .circle{width:20px;height:20px;border-radius:50%;border:2px solid var(--text);margin:0 auto;cursor:pointer;flex-shrink:0;}
 .circle.on{background:var(--accent);}
 .weekwrap{border:2px dashed var(--wc,var(--accent));border-radius:14px;padding:10px 12px;margin-bottom:16px;position:relative;overflow:hidden;background:var(--card);}
@@ -199,7 +198,6 @@ const THEMES=[
 ];
 const PAGE_PALETTE=["#fde8e4","#e8f3ea","#ece6f7","#fff3d6","#e3f1f6","#fbe6f0","#e9f2dc","#f8e8dc"];
 
-// English-only 2027 calendar entries (festivals, vratams, tithis, sankramanas, jayantis)
 const CALENDAR_2027 = {
   "2027-01-01": [["🎉", "New Year's Day"]],
   "2027-01-03": [["🪷", "Saphala Ekadashi"]],
@@ -220,7 +218,6 @@ const CALENDAR_2027 = {
   "2027-01-26": [["🇮🇳", "Republic Day"]],
   "2027-01-28": [["📜", "Lala Lajpat Rai Jayanti"]],
   "2027-01-30": [["🕯️", "Mahatma Gandhi Punyatithi"]],
-
   "2027-02-02": [["🪷", "Shattila Ekadashi"]],
   "2027-02-03": [["🔱", "Pradosha Vratam"]],
   "2027-02-04": [["🔱", "Masa Shivaratri"]],
@@ -237,7 +234,6 @@ const CALENDAR_2027 = {
   "2027-02-24": [["🐘", "Sankatahara Chaturthi"]],
   "2027-02-25": [["✨", "Meher Baba Jayanti"]],
   "2027-02-28": [["🔬", "National Science Day"]],
-
   "2027-03-02": [["📜", "Swami Dayananda Saraswati Jayanti"]],
   "2027-03-05": [["🔱", "Jumat-ul-Wida, Pradosha Vratam"]],
   "2027-03-06": [["🔱", "Masa Shivaratri, Maha Shivaratri, Shab-e-Qadr"]],
@@ -254,7 +250,6 @@ const CALENDAR_2027 = {
   "2027-03-25": [["🐘", "Sankatahara Chaturthi"]],
   "2027-03-26": [["✝️", "Good Friday"]],
   "2027-03-28": [["🐣", "Easter"]],
-
   "2027-04-01": [["😄", "April Fools' Day"]],
   "2027-04-02": [["🪷", "Papamochani Ekadashi"]],
   "2027-04-04": [["🔱", "Pradosha Vratam"]],
@@ -273,7 +268,6 @@ const CALENDAR_2027 = {
   "2027-04-20": [["🌕", "Pournami, Chaitra Pournami, Hanuman Jayanti, Sri Satyanarayana Puja"]],
   "2027-04-22": [["ℹ️", "Blank entry in source calendar"]],
   "2027-04-24": [["🐘", "Sankatahara Chaturthi"]],
-
   "2027-05-01": [["🛠️", "May Day"]],
   "2027-05-02": [["🪷", "Varuthini Ekadashi"]],
   "2027-05-04": [["🔱", "Masa Shivaratri, Pradosha Vratam"]],
@@ -289,7 +283,6 @@ const CALENDAR_2027 = {
   "2027-05-18": [["🦁", "Narasimha Jayanti"]],
   "2027-05-20": [["🌕", "Pournami, Sri Kurma Jayanti, Buddha Pournami, Sri Satyanarayana Puja"]],
   "2027-05-24": [["🐘", "Sankatahara Chaturthi"]],
-
   "2027-06-01": [["🪷", "Apara Ekadashi"]],
   "2027-06-02": [["🎉", "Telangana Formation Day, Pradosha Vratam"]],
   "2027-06-03": [["🔱", "Masa Shivaratri"]],
@@ -305,7 +298,6 @@ const CALENDAR_2027 = {
   "2027-06-18": [["🌕", "Pournami, Vat Savitri Pournami, Satyanarayana Vratam"]],
   "2027-06-20": [["💙", "Father's Day"]],
   "2027-06-22": [["🐘", "Angaraki Sankashti Chaturthi, Sankatahara Chaturthi"]],
-
   "2027-07-01": [["🔱", "Pradosha Vratam"]],
   "2027-07-02": [["🔱", "Masa Shivaratri"]],
   "2027-07-03": [["✝️", "St. Thomas Day"]],
@@ -321,7 +313,6 @@ const CALENDAR_2027 = {
   "2027-07-18": [["🌕", "Vyasa Puja, Guru Pournami, Pournami, Sri Satyanarayana Puja"]],
   "2027-07-22": [["🐘", "Sankatahara Chaturthi"]],
   "2027-07-29": [["🪷", "Kamika Ekadashi"]],
-
   "2027-08-01": [["🤝", "Friendship Day"]],
   "2027-08-02": [["🌑", "Amavasya, Somavara Vratam"]],
   "2027-08-03": [["🌙", "Moonrise (Chandrodayam)"]],
@@ -341,7 +332,6 @@ const CALENDAR_2027 = {
   "2027-08-29": [["🔱", "Pradosha Vratam"]],
   "2027-08-30": [["🔱", "Masa Shivaratri"]],
   "2027-08-31": [["🌾", "Polala Amavasya, Amavasya"]],
-
   "2027-09-01": [["🌙", "Moonrise (Chandrodayam)"]],
   "2027-09-03": [["🐗", "Varaha Jayanti"]],
   "2027-09-04": [["🐘", "Chaturthi Vratam, Vinayaka Chavithi, Rishi Panchami"]],
@@ -363,7 +353,6 @@ const CALENDAR_2027 = {
   "2027-09-28": [["🔱", "Masa Shivaratri"]],
   "2027-09-29": [["🌑", "Mahalaya Amavasya"]],
   "2027-09-30": [["🌼", "Devi Sharad Navaratri Begins, Bathukamma Begins"]],
-
   "2027-10-01": [["🌙", "Moonrise (Chandrodayam)"]],
   "2027-10-02": [["🇮🇳", "Gandhi Jayanti, Lal Bahadur Shastri Jayanti"]],
   "2027-10-03": [["🙏", "Chaturthi Vratam"]],
@@ -380,7 +369,6 @@ const CALENDAR_2027 = {
   "2027-10-26": [["🪷", "Vaishnava Rama Ekadashi"]],
   "2027-10-27": [["🪔", "Dhanteras, Masa Shivaratri, Pradosha Vratam"]],
   "2027-10-29": [["🪔", "Diwali"]],
-
   "2027-11-01": [["🙏", "Somavara Vratam"]],
   "2027-11-02": [["🙏", "Chaturthi Vratam"]],
   "2027-11-04": [["☀️", "Skanda Shashthi, Surya Shashthi"]],
@@ -397,7 +385,6 @@ const CALENDAR_2027 = {
   "2027-11-26": [["🔱", "Masa Shivaratri"]],
   "2027-11-27": [["🌑", "Amavasya"]],
   "2027-11-29": [["🌙", "Moonrise, Somavara Vratam"]],
-
   "2027-12-01": [["🎗️", "World AIDS Day"]],
   "2027-12-02": [["🙏", "Chaturthi Vratam"]],
   "2027-12-04": [["🙏", "Skanda Shashthi"]],
@@ -436,12 +423,9 @@ function saveBirthdays(list){save("birthdays_2027",list);}
 function getDayEvents(y,m,d){
   const k=key(y,m,d);
   const items=[];
-  const festList=CALENDAR_2027[k]||[];
-  festList.forEach(([ic,label])=>items.push({type:"fest",icon:ic,label}));
+  (CALENDAR_2027[k]||[]).forEach(([ic,label])=>items.push({type:"fest",icon:ic,label}));
   const mmdd=pad(m+1)+"-"+pad(d);
-  getBirthdays().filter(b=>b.mmdd===mmdd).forEach(b=>{
-    items.push({type:"bday",icon:"🎂",label:`${b.name} — Birthday`});
-  });
+  getBirthdays().filter(b=>b.mmdd===mmdd).forEach(b=>items.push({type:"bday",icon:"🎂",label:`${b.name} — Birthday`}));
   return items;
 }
 
@@ -450,8 +434,9 @@ function getUpcomingPreviews(y,m,d,daysAhead=2){
   for(let offset=1;offset<=daysAhead;offset++){
     const dt=new Date(y,m,d+offset);
     if(dt.getFullYear()!==YEAR)continue;
-    const evs=getDayEvents(dt.getFullYear(),dt.getMonth(),dt.getDate());
-    evs.forEach(ev=>previews.push({offset,dateKey:key(dt.getFullYear(),dt.getMonth(),dt.getDate()),...ev}));
+    getDayEvents(dt.getFullYear(),dt.getMonth(),dt.getDate()).forEach(ev=>{
+      previews.push({offset,dateKey:key(dt.getFullYear(),dt.getMonth(),dt.getDate()),...ev});
+    });
   }
   return previews;
 }
@@ -478,7 +463,7 @@ function showEventPopup(y,m,d,forceShow=false){
     upcoming.forEach(e=>html+=`<li>${e.icon} <b>${e.dateKey}</b>: ${e.label}</li>`);
     html+="</ul></div>";
   }
-  document.getElementById('modalTitle').textContent=`✨ Highlights & Previews`;
+  document.getElementById('modalTitle').textContent="✨ Highlights & Previews";
   document.getElementById('modalBody').innerHTML=html;
   document.getElementById('eventModal').classList.add('open');
 }
@@ -496,17 +481,13 @@ function addBirthday(){
   const val=dateEl.value;
   if(!name||!val)return;
   const parts=val.split("-");
-  const mmdd=`${parts[1]}-${parts[2]}`;
   const list=getBirthdays();
-  list.push({id:Date.now(),name,mmdd});
+  list.push({id:Date.now(),name,mmdd:`${parts[1]}-${parts[2]}`});
   saveBirthdays(list);
   nameEl.value="";
   renderBirthdayList();
 }
-function deleteBirthday(id){
-  saveBirthdays(getBirthdays().filter(b=>b.id!==id));
-  renderBirthdayList();
-}
+function deleteBirthday(id){saveBirthdays(getBirthdays().filter(b=>b.id!==id));renderBirthdayList();}
 function renderBirthdayList(){
   const list=getBirthdays().sort((a,b)=>a.mmdd.localeCompare(b.mmdd));
   const el=document.getElementById('bdayList');
@@ -542,10 +523,7 @@ function renderMonth(){
     cells+=`<div class="day${we}${fest}${bday}${isToday}" onclick="openDay(${d})">${d}</div>`;
   }
   const monthEntries=[];
-  for(let d=1;d<=dim;d++){
-    const evs=getDayEvents(cur.y,cur.m,d);
-    if(evs.length)monthEntries.push({d,evs});
-  }
+  for(let d=1;d<=dim;d++){const evs=getDayEvents(cur.y,cur.m,d);if(evs.length)monthEntries.push({d,evs});}
   const listHtml=monthEntries.length
     ? monthEntries.map(x=>`<div style="padding:5px 0;border-bottom:1px dashed var(--accent2);font-size:.84em;cursor:pointer;" onclick="openDay(${x.d})"><b>${x.d} ${MONTHS[cur.m].slice(0,3)}</b> — ${x.evs.map(e=>`${e.icon} ${e.label}`).join(" · ")}</div>`).join("")
     : `<div style="opacity:.7;font-size:.85em;">No entries this month.</div>`;
@@ -560,9 +538,7 @@ function renderMonth(){
    <div class="quote">"${QUOTES[cur.m]}"</div>
   </header>
   <div class="view">
-    <div class="toolbar">
-      <button class="pillbtn primary" onclick="openBirthdayModal()">🎂 Birthdays</button>
-    </div>
+    <div class="toolbar"><button class="pillbtn primary" onclick="openBirthdayModal()">🎂 Birthdays</button></div>
     <div class="card"><div class="month-grid">${cells}</div></div>
     <div class="card"><h2>Festivals, Observances & Birthdays</h2>${listHtml}</div>
   </div>`;
@@ -593,10 +569,7 @@ function renderDay(){
 
   document.getElementById('app').innerHTML=`
   <header class="top">
-    <div class="dayhead">
-      <h1>Daily Planner</h1>
-      <div>${tags||""}</div>
-    </div>
+    <div class="dayhead"><h1>Daily Planner</h1><div>${tags||""}</div></div>
     <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px;">
       <div>${MONTHS[cur.m]} ${cur.d}, ${cur.y}</div>
       <div style="display:flex;gap:6px;">
@@ -759,9 +732,7 @@ function renderPages(){
   setActiveNav('pages'); spawnAmbient();
 }
 
-function setActiveNav(v){
-  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.v===v));
-}
+function setActiveNav(v){document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.v===v));}
 document.getElementById('nav').addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b)return;
   view=b.dataset.v;
